@@ -1,0 +1,26 @@
+body {
+  background-color: #ffe9ff;
+}
+
+
+  /* 目次のリストを横並びにする例 */
+nav ul {
+  display: flex;
+  flex-wrap: wrap; /* 画面幅に収まらないときに折り返す */
+  gap: 8px 16px;   /* 縦の隙間 8px / 横の隙間 16px */
+  list-style: none; /* 黒丸（・）を消す */
+  padding: 0;
+  margin: 0;
+}
+
+h2 {
+  background-color: #ff80ff;
+}
+
+h3 {
+  background-color: #e170e1;
+}
+
+.saiteki {
+    text-decoration: underline;
+}
